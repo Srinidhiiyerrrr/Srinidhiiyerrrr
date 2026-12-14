@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 276" fill="none">
+ <defs>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#393c42" stroke-width="1.2"/></pattern>
+  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fe6431" stop-opacity="0"/><stop offset="1" stop-color="#fe6431" stop-opacity=".54"/></linearGradient>
+  <pattern id="pins" width="12" height="22" patternUnits="userSpaceOnUse"><rect x="2" width="8" height="22" rx="1" stroke="#b6b9bb" fill="#3b3d42"/><path d="M2 6h8m-8 4h8M2 18h8" stroke="#878b91"/></pattern>
+  <g id="side">
+   <path d="M-53 74v21l-24 24v100m36-145v27l-23 23v65m35-115v36l-20 20v35m32-91v27l-7 7v80m18-114v83m13-83v43l13 13v50m-1-106v36l14 14v60m-2-110v30l18 18v50M43 74v24l23 23v69M55 74v17l29 29v100" stroke="#676a6c"/>
+   <g fill="#1e2024" stroke="#b3b6b4"><circle cx="-77" cy="119" r="3"/><circle cx="-29" cy="110" r="3"/><circle cx="-6" cy="122" r="3"/><circle cx="20" cy="130" r="3"/><circle cx="84" cy="120" r="3"/></g>
+   <rect x="-60" y="55" width="120" height="22" fill="url(#pins)"/>
+  </g>
+ </defs>
+ <path fill="#1d2025" d="M0 0h460v276H0z"/><path fill="url(#grid)" d="M0 0h460v276H0z"/>
+ <g transform="translate(230 138) rotate(-22)">
+  <use xlink:href="#side"/><use xlink:href="#side" transform="rotate(90)"/><use xlink:href="#side" transform="rotate(180)"/><use xlink:href="#side" transform="rotate(270)"/>
+  <rect x="-64" y="-64" width="128" height="128" rx="6" fill="#111317" stroke="#b2b3b4"/>
+  <rect x="-60" y="-60" width="120" height="120" rx="4" fill="#26292e" stroke="#6c6e75"/>
+  <rect x="-46" y="-46" width="92" height="92" fill="#191a1f" stroke="#4f5157"/>
+  <circle cx="-52" cy="-52" r="3" fill="#f97842"/>
+  <path stroke="#adacad" stroke-width="2.4" d="M-35-27h46m-46 7h24m-24 7H1M-35 21h53m-53 7h36"/>
+  <path stroke="#838789" stroke-width="9" stroke-dasharray="1 3 2 3 4 2" d="M-34 3h67"/>
+ </g>
+ <path d="M46 78h368v66H46z" fill="url(#glow)"/>
+ <path d="M44 144h372" stroke="#ff6224" stroke-width="4"/><path d="M44 144h372" stroke="#ffe3c6"/>
+ <g stroke="#ff8956" stroke-width="2"><path d="M118 54V37h17m190 0h17v17M118 222v17h17m190 0h17v-17"/></g>
+</svg>

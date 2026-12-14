@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 276" fill="none">
+ <defs>
+  <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#a4a6a9"/></pattern>
+  <linearGradient id="paper" x2=".8" y2=".6"><stop stop-color="#fff"/><stop offset="1" stop-color="#f6f4ef"/></linearGradient>
+  <g id="sheet"><rect width="146" height="188" rx="3" fill="#787f85" stroke="#25272b" stroke-width="1.5"/><rect x="-3" y="-3" width="146" height="188" rx="3" fill="url(#paper)" stroke="#22262b" stroke-width="1.5"/></g>
+ </defs>
+ <path fill="#d6dbdd" d="M0 0h460v276H0z"/><path fill="url(#grid)" d="M0 0h460v276H0z"/>
+ <g stroke="#747b81" stroke-dasharray="3 4"><path d="M0 136h460M230 0v276"/><circle cx="230" cy="138" r="112"/><circle cx="230" cy="138" r="125"/></g>
+ <g transform="matrix(.97 -.27 .25 .81 144 75)">
+  <rect x="-22" y="16" width="150" height="188" rx="5" fill="#24272a" opacity=".2"/>
+  <use xlink:href="#sheet" x="-19" y="3"/><use xlink:href="#sheet" x="-8" y="-3"/>
+  <use xlink:href="#sheet" x="4" y="-10"/>
+  <path d="M4-10H145v51H4z" fill="#202327"/>
+  <path d="M18 8h61" stroke="#fefdf7" stroke-width="6"/><path d="M18 23h38" stroke="#c3c4c3" stroke-width="3"/>
+  <path d="M124 1v25M116 10v16m16-20v20" stroke="#ff6836" stroke-width="4"/>
+  <path d="M18 61h74m-74 9h107m-107 9h98m-98 9h43m-43 48h110m-110 9h77m-77 9h62" stroke="#6c7172" stroke-width="2.6"/>
+  <path d="M17 103h82v13H17zM110 105h19v9h-19z" fill="#202327"/>
+  <circle cx="130" cy="129" r="32" fill="#f96731" stroke="#1b1d20" stroke-width="1.5"/>
+  <circle cx="130" cy="129" r="27" stroke="#27292c"/>
+  <path d="m117 128 9 9 18-19" stroke="#fff9e9" stroke-width="5"/>
+ </g>
+</svg>

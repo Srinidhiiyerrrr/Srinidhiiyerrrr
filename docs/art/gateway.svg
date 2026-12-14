@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 276" fill="none">
+ <defs>
+  <linearGradient id="face" x2=".9" y2="1"><stop stop-color="#515356"/><stop offset=".65" stop-color="#25272b"/><stop offset="1" stop-color="#12151a"/></linearGradient>
+  <linearGradient id="metal" x2="1" y2=".6"><stop stop-color="#dedbd1"/><stop offset=".47" stop-color="#fcf8ee"/><stop offset="1" stop-color="#b6b4ac"/></linearGradient>
+  <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".7" fill="#7a301d" opacity=".64"/></pattern>
+  <path id="shield" d="M0-92Q28-75 74-69V-2Q72 48 0 93Q-72 48-74-2V-69Q-28-75 0-92Z"/>
+  <g id="wires" stroke="#6d2a15" stroke-width="1.2">
+    <path d="M-30 112H68l27 27h93m-220-16H59l28 28h113M-28 134H51l29 29h90m-179-18H44l30 30h95m-197-74H77l26 26h78M-10 90H84l26 26h65"/>
+    <g fill="#ffdfb0"><circle cx="68" cy="112" r="3"/><circle cx="51" cy="134" r="3"/><circle cx="74" cy="175" r="3"/></g>
+  </g>
+ </defs>
+ <path fill="#fb7846" d="M0 0h460v276H0z"/><path fill="url(#grid)" d="M0 0h460v276H0z"/>
+ <use xlink:href="#wires"/><use xlink:href="#wires" transform="rotate(180 230 138)"/>
+ <g transform="matrix(.86 -.24 0 .97 201 151)" stroke="#252729" stroke-width="1.5">
+  <use xlink:href="#shield" transform="translate(7 9)" stroke="none" fill="#82361c" opacity=".45"/>
+  <use xlink:href="#shield" fill="#15171a"/><use xlink:href="#shield" x="-7" y="-6" fill="url(#metal)"/>
+  <use xlink:href="#shield" x="24" y="-6" fill="#171819"/><use xlink:href="#shield" x="18" y="-11" fill="#ffb58a"/>
+  <use xlink:href="#shield" x="56" y="-5" fill="#12151a" stroke="#0d0f11"/>
+  <use xlink:href="#shield" x="50" y="-10" fill="url(#face)"/>
+  <use xlink:href="#shield" transform="translate(50 -10) scale(.935)" stroke="#84817d" stroke-width="1.2"/>
+  <path d="M-5-13H21l13-23L52 17l14-36 10 6h25" stroke="#ff8852" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="101" cy="-13" r="5" fill="#f1ece2" stroke="none"/>
+ </g>
+</svg>
